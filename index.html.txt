@@ -1,14 +1,83 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Student Management</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #1e3a8a;
+            color: white;
+            padding: 25px;
+        }
+
+        .container {
+            background-color: white;
+            margin: 40px auto;
+            padding: 30px;
+            width: 80%;
+            max-width: 600px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #1e3a8a;
+        }
+
+        p {
+            color: #444;
+            font-size: 17px;
+        }
+
+        .contributors {
+            background-color: #dbeafe;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+
+        footer {
+            background-color: #1e3a8a;
+            color: white;
+            padding: 15px;
+            margin-top: 40px;
+        }
+    </style>
 </head>
+
 <body>
-    <h1>Welcome to Student Management System</h1>
-<p> changes made by hariharan</p>
-    <h2>GitHub Practical Project</h2>
-    <p>My First GitHub Project</p>
-    <p>This line is created by Kanishkar</p>
+
+    <header>
+        <h1>Welcome to Student Management System</h1>
+        <p>Manage Student Information Easily</p>
+    </header>
+
+    <div class="container">
+        <h2>GitHub Practical Project</h2>
+
+        <p>My First GitHub Project</p>
+
+        <div class="contributors">
+            <h3>Project Contributors</h3>
+            <p>Changes made by Hariharan</p>
+            <p>Additional contribution by Kanishkar</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Student Management System</p>
+    </footer>
+
 </body>
 </html>
